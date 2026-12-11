@@ -93,7 +93,7 @@ export default function CareersPage() {
       <h2 className="mt-8 text-xl font-bold text-[#B8860B]">Core Skills & Tech</h2>
       <p className="mt-2 text-gray-800">
         TypeScript, Node.js, Next.js, Postgres, Redis, WebSockets, REST/GraphQL, Docker, CI/CD, Cloud Platforms, Security by Design,
-        Observability, Prompt/Function-Calling, STT/TTS, Vector Search, Geospatial, and Privacy-first engineering.
+        Observability, Prompt/Function-Calling, STT/TTS, Vector Search, and Privacy-first engineering.
       </p>
 
       <h2 className="mt-10 text-xl font-bold text-[#B8860B]">Apply Now</h2>

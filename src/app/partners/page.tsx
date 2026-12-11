@@ -42,7 +42,7 @@ export default function PartnersPage() {
     {
       group: "Public Sector & NGOs",
       value:
-        "Build trustworthy participation metrics and inclusive digital services.",
+        "Explore responsible communication and accessible digital services where customer needs are validated.",
     },
   ];
 

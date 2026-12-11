@@ -20,24 +20,9 @@ export const metadata: Metadata = buildPageMetadata({
 export default function CaseStudiesPage() {
   const items = [
     {
-      title: "Conversation Platform (ACA)",
+      title: "Automated Call Attender (ACA)",
       plan:
         "Pilot deployments to measure answer rates, resolution speed, and customer satisfaction. Compare cost-per-conversation vs. manual handling.",
-    },
-    {
-      title: "Attendance & Participation",
-      plan:
-        "Run controlled trials to validate verification accuracy and reporting transparency under varied network and regional conditions.",
-    },
-    {
-      title: "Engagement Automation",
-      plan:
-        "A/B testing for content quality, cadence, and conversion impact; build repeatable playbooks aligned with brand voice.",
-    },
-    {
-      title: "Knowledge Orchestrator",
-      plan:
-        "Evaluate retrieval accuracy, source coverage, and time-to-answer; measure agent productivity gains with audit trails.",
     },
   ];
 
@@ -89,7 +74,7 @@ export default function CaseStudiesPage() {
         Case Studies (Planned)
       </h1>
       <p className="mt-3 text-gray-700">
-        We are outlining objective, verifiable studies for each product. Results will be shared transparently as pilots complete.
+        We are outlining objective, verifiable ACA pilot studies. Results will be shared transparently as pilots complete.
       </p>
 
       <div className="mt-8 grid md:grid-cols-2 gap-6">

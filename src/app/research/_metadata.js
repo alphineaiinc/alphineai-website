@@ -6,15 +6,15 @@ import { buildPageMetadata, webPageJsonLd, breadcrumbsJsonLd, JsonLd } from "@/l
 export const metadata: Metadata = buildPageMetadata({
   title: "Research & Innovation | Alphine AI",
   description:
-    "Explore Alphine AI’s research in multimodal reasoning, ethical AI, and geospatial cognition. Our open initiatives drive transparency and global collaboration in artificial intelligence.",
+    "Explore Alphine AI’s research priorities in responsible AI communication, secure engineering automation and evidence-based evaluation.",
   path: "/research",
   keywords: [
     "Alphine AI research",
     "AI innovation",
     "ethical AI research",
     "AI transparency",
-    "AI publications",
-    "AI datasets",
+    "AI evaluation",
+    "AI engineering",
     "AI models",
   ],
 });
