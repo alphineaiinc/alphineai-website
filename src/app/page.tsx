@@ -46,8 +46,8 @@ const sections = [
     title: "Our Future — Purpose at the Speed of Possibility",
     para: `The future of Alphine AI lies in extending intelligence beyond automation — toward foresight, collaboration, and empathy. 
     We will continue to pioneer platforms that anticipate needs, augment human decision-making, and strengthen global resilience. 
-    Our roadmap spans intelligent communication, digital infrastructure, and adaptive analytics — all built on the foundations of 
-    privacy and trust. We measure success by the stability, inclusiveness, and sustainability our systems enable. 
+    Our commercial priority is the Automated Call Attender (ACA), supported by Development Automation as our internal engineering infrastructure. 
+    Future products will be evaluated against customer demand, revenue potential, differentiation and global scalability. We measure success by the stability, inclusiveness, and sustainability our systems enable. 
     Alphine AI’s commitment is unwavering: to shape a future where innovation and ethics move together at the speed of possibility.`,
   },
   {

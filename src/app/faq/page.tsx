@@ -18,8 +18,8 @@ export const metadata: Metadata = buildPageMetadata({
 });
 
 const faqs: { q: string; a: string }[] = [
-  { q: "What is Alphine AI’s core focus?", a: "Building ethical, dependable AI platforms for communication, participation, engagement, and knowledge." },
-  { q: "Are your products available today?", a: "We’re actively developing pilots; public releases will roll out progressively." },
+  { q: "What is Alphine AI’s core focus?", a: "Building ethical, dependable AI for business communication. Our primary commercial priority is ACA, supported by internal Development Automation." },
+  { q: "Are your products available today?", a: "ACA is under development and pilot qualification; commercial availability will be announced when ready." },
   { q: "Do you support multiple languages?", a: "Yes. Multilingual understanding is a core design goal across products." },
   { q: "How do you handle privacy?", a: "Least privilege, encryption in transit/at rest, minimized retention, and transparent logs." },
   { q: "Do you lock customers into your stack?", a: "No. We prioritize interoperability and clear data portability." },

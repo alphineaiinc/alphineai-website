@@ -5,7 +5,7 @@ import { buildPageMetadata, webPageJsonLd, breadcrumbsJsonLd, JsonLd } from "@/l
 export const metadata: Metadata = buildPageMetadata({
   title: "How It Works | Alphine AI",
   description:
-    "Discover how Alphine AI’s intelligent systems integrate speech, automation, and knowledge orchestration to deliver secure, ethical, and scalable solutions for global innovation.",
+    "Discover how Alphine AI’s intelligent systems integrate speech, secure workflows, and business automation to deliver secure, ethical, and scalable solutions for global innovation.",
   path: "/how-it-works",
   keywords: [
     "how Alphine AI works",
@@ -23,18 +23,6 @@ export default function HowItWorksPage() {
       title: "Intelligent Conversations",
       desc: "Low-latency voice and text systems that understand intent, context, and emotion while maintaining professional clarity.",
     },
-    {
-      title: "Participation Intelligence",
-      desc: "Privacy-first verification and defensible metrics for gatherings, programs, and digital participation across the world.",
-    },
-    {
-      title: "Engagement Automation",
-      desc: "AI that aligns communication and content with brand goals, delivering consistent outreach and measurable outcomes.",
-    },
-    {
-      title: "Knowledge Orchestration",
-      desc: "Trusted information retrieval with citations, version control, and access roles—ensuring reliability and accountability.",
-    },
   ];
 
   // ---------- JSON-LD Structured Data ----------
@@ -43,7 +31,7 @@ export default function HowItWorksPage() {
     "@type": "HowTo",
     name: "How Alphine AI Works",
     description:
-      "An overview of Alphine AI’s intelligent system architecture integrating speech, automation, and knowledge orchestration for ethical, scalable solutions.",
+      "An overview of Alphine AI’s intelligent system architecture integrating speech, secure workflows, and business automation for ethical, scalable solutions.",
     step: sections.map((s, i) => ({
       "@type": "HowToStep",
       position: i + 1,
@@ -65,7 +53,7 @@ export default function HowItWorksPage() {
         json={webPageJsonLd({
           title: "How It Works | Alphine AI",
           description:
-            "Discover how Alphine AI’s intelligent systems integrate speech, automation, and knowledge orchestration to deliver secure, ethical, and scalable solutions for global innovation.",
+            "Discover how Alphine AI’s intelligent systems integrate speech, secure workflows, and business automation to deliver secure, ethical, and scalable solutions for global innovation.",
           path: "/how-it-works",
         })}
       />
