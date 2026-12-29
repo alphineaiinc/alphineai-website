@@ -21,7 +21,7 @@ export const commonMeta = {
     type: "website",
     siteName: siteMeta.brand,
     locale: "en_US",
-    images: [{ url: siteMeta.logo, width: 1200, height: 630, alt: "Alphine AI Logo" }],
+    images: [{ url: siteMeta.logo, width: 1000, height: 1000, alt: "Alphine AI Logo" }],
   },
   twitterDefaults: {
     card: "summary_large_image",

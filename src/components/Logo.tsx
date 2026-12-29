@@ -1,8 +1,9 @@
+import Image from "next/image";
+
 export default function Logo() {
   return (
     <div className="text-2xl font-bold hero-glow sparkle">
-      {/* Replace with <img> if you have an actual image logo */}
-      <span>c:\Alphine\Projects\alphineai-website\public\logo.png</span> Alphine
+      <Image src="/logo.png" alt="Alphine AI Logo" width={48} height={48} className="inline-block align-middle" /> Alphine
     </div>
   );
 }
